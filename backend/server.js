@@ -26,7 +26,11 @@ async function requireAuth(req, res, next) {
     next();
 }
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Sports Management System running on port ${PORT}`);
+});
 
 app.use(express.json());
 app.get("/", (req, res) => {
