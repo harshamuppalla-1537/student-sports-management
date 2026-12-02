@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Sports Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">🏆</span><div><strong>Campus</strong><small>SPORTS HUB</small></div></div>
+    <p class="nav-label">WORKSPACE</p>
+    <button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+    <button class="nav" data-page="athletes">♟ <span>Athletes</span></button>
+    <button class="nav" data-page="teams">⚑ <span>Teams</span></button>
+    <button class="nav" data-page="events">◷ <span>Sports Events</span></button>
+    <button class="nav" data-page="registrations">✓ <span>Registrations</span></button>
+    <div class="sidebar-note"><div>💡</div><b>Stay active!</b><p>Every champion starts with a single step.</p></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">COLLEGE SPORTS PORTAL</span><h1 id="page-title">Dashboard</h1></div><div class="profile"><span class="avatar">AD</span><div><b>Administrator</b><small>Sports Coordinator</small></div></div></header>
+    <section id="content"></section>
+    <footer>Campus Sports Hub <span>•</span> Student Sports Management System</footer>
+  </main>
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="close-modal">×</button><h2 id="modal-title">Add record</h2><form id="record-form"></form></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
