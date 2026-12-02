@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #123d52, #17647b);
+    min-height: 100vh;
+}
+
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 7px 12px 30px;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    min-height: 650px;
+    padding: 68px 43px 40px;
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #092d50;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #667085;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #263c54;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 17px 15px;
+    font-size: 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 11px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #176f89;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: #176f89;
+    color: white;
+    font-size: 19px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #10566d;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#createAccountBtn {
+    margin-top: 13px;
+}
+
+#message {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 16px;
+    color: red;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 55px 25px 35px;
+        min-height: 600px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}

@@ -2,13 +2,39 @@
 const express = require("express");
 const path = require("path");
 const { supabase } = require("./supabase");
+// Authentication middleware
+async function requireAuth(req, res, next) {
+    const authHeader = req.headers.authorization;
 
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+        return res.status(401).json({
+            error: "Please login first"
+        });
+    }
+
+    const token = authHeader.split(" ")[1];
+
+    const { data, error } = await supabase.auth.getUser(token);
+
+    if (error || !data.user) {
+        return res.status(401).json({
+            error: "Invalid or expired login session"
+        });
+    }
+
+    req.user = data.user;
+    next();
+}
 const app = express();
 const PORT = 3000;
 
 app.use(express.json());
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "frontend", "login.html"));
+});
 app.use(express.static(path.join(__dirname, "..", "frontend")));
-
+// Protect all backend API routes
+app.use("/api", requireAuth);
 // Format database records for existing frontend
 const formatters = {
   athletes: (a) => ({
