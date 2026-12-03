@@ -202,16 +202,7 @@ The application is deployed using **Render**.
 - User authentication is handled using Supabase Auth.
 - Backend API routes require a valid access token.
 - Supabase secret credentials are stored in backend environment variables.
-- Frontend uses the Supabase Publishable/anon key.
-
-## 👨‍💻 Project Team
-
-**Team Members:**
-
-1. M. Harshavardhan
-2. G. Geethacharan
-3. P. Ravikumar
-4. P. Vishnu
+- Frontend uses the Supabase Publishable/anon 
 
 ## 🎯 Project Objective
 
